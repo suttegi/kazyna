@@ -2,6 +2,8 @@
 // https://v2.quasar.dev/quasar-cli-vite/quasar-config-file
 
 import { defineConfig } from '#q-app'
+import Components from 'unplugin-vue-components/vite'
+import { AntDesignVueResolver } from 'unplugin-vue-components/resolvers'
 
 export default defineConfig((/* ctx */) => {
   return {
@@ -65,6 +67,10 @@ export default defineConfig((/* ctx */) => {
           },
           { server: false },
         ],
+        Components({
+          dts: false,
+          resolvers: [AntDesignVueResolver({ importStyle: false, resolveIcons: true })],
+        }),
       ],
     },
 

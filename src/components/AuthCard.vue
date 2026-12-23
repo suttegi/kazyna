@@ -45,11 +45,15 @@ defineProps({
 
 .subtitle {
   margin-bottom: 24px;
-  color: #8c8c8c;
+  color: #595959;
 }
 
 .footer {
   margin-top: 16px;
+}
+
+.footer :deep(a) {
+  color: #0958d9;
 }
 
 :deep(.ant-form) {
